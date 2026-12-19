@@ -14615,3 +14615,10 @@ org.eclipse.core.runtime.CoreException: Could not resolve artifact com.cloudinar
 2026-12-19 10:20:34,624 [Worker-23: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
 2026-12-19 10:20:34,625 [Worker-23: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
 2026-12-19 10:20:34,630 [Worker-23: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\adity\OneDrive\Desktop\Hospital_Management_System-main\HMS-BACKEND-API\src\test\resources
+2026-12-19 10:39:17,744 [Worker-4: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is up-to-date. Trying to read.
+2026-12-19 10:40:05,586 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-12-19 10:40:05,612 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-12-19 10:40:05,619 [Worker-37: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\adity\OneDrive\Desktop\Hospital_Management_System-main\HMS-BACKEND-API\src\test\resources
+2026-12-19 10:40:25,337 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2026-12-19 10:40:25,351 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2026-12-19 10:40:25,358 [Worker-29: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory C:\Users\adity\OneDrive\Desktop\Hospital_Management_System-main\HMS-BACKEND-API\src\test\resources
