@@ -1,6 +1,5 @@
-const config = 
-{
-    "url":"http://localhost:1975"
-}
+const config = {
+  url: import.meta.env.VITE_API_URL || "http://localhost:1975"
+};
 
-export default config
+export default config;
